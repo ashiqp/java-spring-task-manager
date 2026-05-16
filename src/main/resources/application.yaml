@@ -1,0 +1,5 @@
+spring:
+  application:
+   name: spring-taskmanager
+server:
+  port: 8080
